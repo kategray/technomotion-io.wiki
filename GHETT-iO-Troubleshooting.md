@@ -11,4 +11,4 @@ To determine if you are affected, connect a wire between the first and seventh w
 #### Fix
 To fix, download firmware 2.0 or higher, and flash with PSoC Programmer, not the bootloader.
 
-See [This video](https://youtu.be/1meVonap8Cw) for firmware update instructions.
+See [this video](https://youtu.be/1meVonap8Cw) for firmware update instructions.

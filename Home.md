@@ -8,3 +8,6 @@ Welcome to the technomotion-io wiki!
 
 # Dance Dance Revolution
 [[Dance Dance Revolution JAMMA pinout]]
+
+# USB Descriptors
+[[J-Pac USB Descriptors]]

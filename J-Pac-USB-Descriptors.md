@@ -1,3 +1,4 @@
+## TDD Report
 ```Information for device Ultimarc J-PAC (VID=0xD209 PID=0x0450):
 
 Connection Information:
@@ -183,4 +184,96 @@ Ultimarc J-PAC (VID=0xD209 PID=0x0450) Port: 1
 Running on: Windows 10 or greater
 
 Brought to you by TDD v2.0.0, Jul 12 2017, 15:09:10
+```
+
+## USB Control Center Report
+```xml
+<HID_DEVICE>
+	FriendlyName=""
+	Manufacturer="Ultimarc J-PAC"
+	Product="J-PAC"
+	SerialNumber="9"
+	VendorID="D2 09"
+	ProductID="04 50"
+	Class="00h"
+	SubClass="00h"
+	Protocol="00h"
+	BcdUSB="00 00"
+	Usage="00 06"
+	UsagePage="00 01"
+	Version="00 34"
+	<INPUT>
+		RptByteLen="33"
+		Buttons="2"
+		Values="0"
+		<BUTTON>
+			ReportID="0"
+			Usage="00 E0"
+			UsagePage="00 07"
+			UsageMax="00 E7"
+			BitField="00 02"
+			LinkCollection="00 00"
+			LinkUsage="00 06"
+			LinkUsagePage="00 01"
+			IsAlias="False"
+			IsRange="True"
+			IsStringRange="False"
+			IsDesignatorRange="False"
+			IsAbsolute="True"
+			StringIndex="0"
+			StringMax="0"
+			DesignatorIndex="0"
+			DesignatorMax="0"
+			DataIndex="0"
+			DataIndexMax="7"
+		</BUTTON>
+		<BUTTON>
+			ReportID="0"
+			Usage="00 00"
+			UsagePage="00 07"
+			UsageMax="00 65"
+			BitField="00 00"
+			LinkCollection="00 00"
+			LinkUsage="00 06"
+			LinkUsagePage="00 01"
+			IsAlias="False"
+			IsRange="True"
+			IsStringRange="False"
+			IsDesignatorRange="False"
+			IsAbsolute="True"
+			StringIndex="0"
+			StringMax="0"
+			DesignatorIndex="0"
+			DesignatorMax="0"
+			DataIndex="8"
+			DataIndexMax="109"
+		</BUTTON>
+	</INPUT>
+	<OUTPUT>
+		RptByteLen="2"
+		Buttons="1"
+		Values="0"
+		<BUTTON>
+			ReportID="0"
+			Usage="00 01"
+			UsagePage="00 08"
+			UsageMax="00 05"
+			BitField="00 02"
+			LinkCollection="00 00"
+			LinkUsage="00 06"
+			LinkUsagePage="00 01"
+			IsAlias="False"
+			IsRange="True"
+			IsStringRange="False"
+			IsDesignatorRange="False"
+			IsAbsolute="True"
+			StringIndex="0"
+			StringMax="0"
+			DesignatorIndex="0"
+			DesignatorMax="0"
+			DataIndex="0"
+			DataIndexMax="4"
+		</BUTTON>
+	</OUTPUT>
+</HID_DEVICE>
 ```

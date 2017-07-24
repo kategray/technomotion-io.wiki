@@ -7,7 +7,7 @@ Welcome to the technomotion-io wiki!
 [[ITG-IO]]
 
 # Dance Dance Revolution
-[[Dance Dance Revolution JAMMA pinout]]
+[[Dance Dance Revolution JAMMA pinout]]  
 [[Dance Dance Revolution connectors]]
 
 # USB Descriptors

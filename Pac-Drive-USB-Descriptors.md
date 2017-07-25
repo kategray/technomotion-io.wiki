@@ -1,4 +1,5 @@
 ## TDD Report
+```
 Information for device LED Controller (VID=0xD209 PID=0x1500):
 
 Connection Information:
@@ -88,6 +89,7 @@ LED Controller (VID=0xD209 PID=0x1500) Port: 2
 Running on: Windows 7 with Service Pack 1
 
 Brought to you by TDD v2.0.0, Jul 12 2017, 15:09:10
+```
 
 ## USB Control Center Report
 ```xml

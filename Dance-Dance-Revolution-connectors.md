@@ -9,5 +9,9 @@ Cabinet  | JST XMR-10V
 Strobes  | JST XMR-06V
 
 ## Pads
+Function | Part Number
+-------- | -----------
+Sensor   | YLP-02V
+Sensor   | YLR-02V
 
 ## Coin Door

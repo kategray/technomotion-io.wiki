@@ -9,9 +9,23 @@ Cabinet  | JST XMR-10V
 Strobes  | JST XMR-06V
 
 ## Pads
-Function | Part Number
--------- | -----------
-Sensor   | YLP-02V
-Sensor   | YLR-02V
+Function               | Part Number
+---------------------- | -----------
+Sensor Output          | YLP-02V
+Sensor Input           | YLR-02V
+Cabinet to Pad (Data)  | YLP-12V
+Pad to Cabinet (Data)  | YLR-12V
+Cabinet to Pad (Power) | VLP-06V
+Pad to Cabinet (Power) | VLR-06V
 
 ## Coin Door
+Function         | Part Number
+---------------- | -----------
+Coin door to Cab | YLP-06V
+Cab to Coin Door | YLR-06V
+Counter Out      | YLP-02V
+Counter In       | YLR-02V
+Counters Out     | YLP-04V
+Counters In      | YLR-04V
+
+See https://www.betsonparts.com/downloads/dl/file/id/86/dance_dance_revolution_super_nova_wiring.pdf

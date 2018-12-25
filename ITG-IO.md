@@ -3,7 +3,7 @@ Outputs:
 First byte 0x00
 
 Second Byte
-
+--- | ---
 | 0x01 | P1 Right |
 | 0x02 | P1 Left |
 | 0x04 | P1 Down |
@@ -15,6 +15,7 @@ Second Byte
 
 Third Byte
 
+--- | ---
 | 0x01 | Marquee Top Left |
 | 0x02 | Marquee Bottom Left |
 | 0x04 | Marquee Top Right |

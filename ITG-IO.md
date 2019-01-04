@@ -34,4 +34,4 @@ Third Byte
 | ---- | ------- |---- ------- | ------- |
 | KK 396 | Molex | Header | For arcade video input |
 | 4N32 | Generic | Darlington Optocoupler | Isolation for strobe output |
-| CY7C63413C-PVXC | Cypress Semiconductor | USB I/O Controller |
+| CY7C63413C-PVXC | Cypress Semiconductor | USB I/O Controller | Drives inputs and outputs |

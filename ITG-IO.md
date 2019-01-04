@@ -1,4 +1,4 @@
-Outputs:
+# Outputs
 
 First byte 0x00
 
@@ -27,3 +27,11 @@ Third Byte
 | 0x20 | P1 Cabinet |
 | 0x40 | Cabinet Coin |
 | 0x80 | Subwoofer |
+
+# Bill of Materials
+
+| Part | Company | Description | Purpose |
+| ---- | ------- |---- ------- | ------- |
+| KK 396 | Molex | Header | For arcade video input |
+| 4N32 | Generic | Darlington Optocoupler | Isolation for strobe output |
+| CY7C63413C-PVXC | Cypress Semiconductor | USB I/O Controller |

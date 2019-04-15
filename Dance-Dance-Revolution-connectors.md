@@ -28,4 +28,21 @@ Counter In       | YLR-02V
 Counters Out     | YLP-04V
 Counters In      | YLR-04V
 
+## Stage PCB Main Connector
+Pin | Function
+--- | --------
+1   | Common (Ground)
+2   | Up Sensor
+3   | Down Sensor
+4   | Left Sensor
+5   | Right Sensor
+6   | Not Connected
+7   | Up Light
+8   | Down Light
+9   | Left Light
+10  | Right Light
+11  | Data
+12  | Test
+13  | Common (Ground)
+
 See https://www.betsonparts.com/downloads/dl/file/id/86/dance_dance_revolution_super_nova_wiring.pdf

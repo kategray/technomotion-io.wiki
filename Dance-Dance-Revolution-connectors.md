@@ -18,6 +18,21 @@ Pad to Cabinet (Data)  | YLR-12V
 Cabinet to Pad (Power) | VLP-06V
 Pad to Cabinet (Power) | VLR-06V
 
+## Stage PCB Panel Connector
+Pin | Function
+--- | --------
+1   | GND
+2   | SW1 (Up)
+3   | SW2 (Down)
+4   | SW3 (Left)
+5   | SW4 (Right)
+6   | +12V
+7   | CTRL1 (Light)
+8   | GND
+9   | +12V
+10  | CTRL2 (Unused)
+11  | GND
+
 ## Coin Door
 Function         | Part Number
 ---------------- | -----------
@@ -41,7 +56,7 @@ Pin | Function
 8   | Down Light
 9   | Left Light
 10  | Right Light
-11  | Data
+11  | Light 5 / Data
 12  | Test
 13  | Common (Ground)
 
